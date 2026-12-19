@@ -1,0 +1,21 @@
+# Python environment
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Sensitive files
+.env
+*.pem
+*.key
+
+# Raw dataset
+data/raw/
+
+# Temporary files
+*.log
+.DS_Store
